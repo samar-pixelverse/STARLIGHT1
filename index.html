@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starlight Dash</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">NIGHT SHIFT 01</p>
+          <h1>Starlight Dash</h1>
+        </div>
+        <button id="soundButton" class="icon-button" type="button" aria-label="Toggle sound">
+          <span id="soundIcon">♪</span>
+        </button>
+      </header>
+
+      <section class="game-card">
+        <canvas id="gameCanvas" width="900" height="560" aria-label="Starlight Dash game"></canvas>
+
+        <div class="hud" aria-live="polite">
+          <div class="stat"><span>SCORE</span><strong id="score">0</strong></div>
+          <div class="stat center"><span>TIME</span><strong id="time">30</strong></div>
+          <div class="stat right"><span>BEST</span><strong id="best">0</strong></div>
+        </div>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-panel">
+            <p id="overlayEyebrow" class="eyebrow">READY?</p>
+            <h2 id="overlayTitle">Catch the stars</h2>
+            <p id="overlayText">Move with your mouse or touch. Avoid meteors!</p>
+            <button id="startButton" type="button">Start game</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
